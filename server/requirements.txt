@@ -1,0 +1,9 @@
+# WearAgain Local AI Vision & Background Removal Service
+rembg>=2.0.56
+onnxruntime>=1.17.0
+pillow>=10.0.0
+numpy>=1.26.0
+
+# Optional: FashionCLIP zero-shot garment classification (recommended)
+torch>=2.1.0
+transformers>=4.38.0
