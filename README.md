@@ -4,6 +4,10 @@
 
 WearAgain is a consumer fashion-technology platform designed to help young adults and conscious dressers organize their wardrobe, eliminate morning decision fatigue, discover new combinations with existing clothes, and curb impulse purchases.
 
+## 📦 Download Android APK
+
+- **[Download WearAgain.apk (v1.0.0)](https://github.com/Nithish-Bharathwaj-N/WEARAGAIN/releases/download/v1.0.0/WearAgain.apk)** — Standalone Android release build ([All Releases](https://github.com/Nithish-Bharathwaj-N/WEARAGAIN/releases/tag/v1.0.0))
+
 ---
 
 ## 🌟 Core Product Pillars
