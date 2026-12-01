@@ -39,3 +39,6 @@ yarn-error.*
 
 # Reference prototype (separate git repo)
 screenshot-exact-match/
+
+# Built APKs (hosted on GitHub Releases)
+*.apk
